@@ -1,6 +1,6 @@
 # Corey Tasz · Slid Phi Labs
 
-I build **small, testable products at the boundary of computation and AI**. Slid Phi Labs focuses on tools that make software more reliable, inspectable, and useful.
+I build **small, testable products at the boundary of computation and AI**. Slid Phi Labs, Inc. focuses on tools that make software more reliable, inspectable, and useful. NVIDIA Inception member (approved December 2026); LvlUp Institute member (accepted November 2026).
 
 ## Selected products
 
@@ -13,7 +13,7 @@ I build **small, testable products at the boundary of computation and AI**. Slid
 | **Tollkeeper** | Ten live tools on the road agents travel, each with a posted price. The caller pays, and every call returns a signed receipt. | [site](https://www.slidphilabs.com/tollkeeper) |
 | **AwLPay** | Any chain, any token with verifiable value. Anything-to-anything conversion when a valid path survives fees — otherwise it refuses. | [site](https://www.slidphilabs.com/awlpay) |
 | **ExactOdds** | Provably-fair gaming: commit-reveal outcomes with byte-identical rules across every runtime. The refusal is the product. | [site](https://www.slidphilabs.com/exactodds) |
-| **Compression** | Four ways in, one method. TNSSRC runs on your own machine (Silesia: 43,724,575 bytes, about 43.72M; beats xz-9, not a #1 claim). PCC is the hosted version. TRUSTREAM handles live streams. Pulsar is the free demo. | [hosted PCC](https://www.slidphilabs.com/pcc) · [TRUSTREAM](https://www.slidphilabs.com/trustream) |
+| **Compression** | Four ways in, one method. TNSSRC runs on your own machine. PCC is served through SDK, API, and MCP surfaces. TRUSTREAM handles live streams. Pulsar is the free demo. | [PCC](https://www.slidphilabs.com/pcc) · [TRUSTREAM](https://www.slidphilabs.com/trustream) |
 | **Pulsar** | An open GPLv3 lossless compressor and reproducible technical demonstration from Slid Phi Labs. | [source](https://github.com/ceedot-rock/pulsar-best) |
 | **Quikgater** | Pay-per-fact web fetching for AI agents using the x402 payment protocol. | [site](https://www.slidphilabs.com/quikgater) |
 | **Great Agentic Olympiad** | An open competition framework for measuring agent and human–agent team performance. | [project](https://github.com/Slid-Phi-Labs/great-agentic-olympiad) · [site](https://www.slidphilabs.com/olympiad) |
